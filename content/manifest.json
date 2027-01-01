@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "stories": [
   {
    "id": "fox_truth",
@@ -208,6 +208,41 @@
      "path": "stories/night_ferry.json",
      "sha256": "c975ab293d6d60e3eadf35835ba5a4b783a758371e91e393a7cb68765778e3bf",
      "size": 264
+    }
+   }
+  },
+  {
+   "id": "mountain_inn",
+   "title": "The Mountain Inn",
+   "subtitle": "Water wheel \u00b7 summer night \u00b7 hot spring",
+   "color": "0xFFB9A4FF",
+   "length": "9 min",
+   "after": "night",
+   "files": {
+    "voice": {
+     "path": "stories/mountain_inn_voice.ogg",
+     "sha256": "efde66de1466f0ac8718e0f53498d69a72667ee30d38290a2ab4bd8a2b0369cc",
+     "size": 3709710
+    },
+    "fx": {
+     "path": "stories/mountain_inn_fx.ogg",
+     "sha256": "729e0941a0b3708f793ab4c1fe066decd66fe6fb30e97e59d19e9900db6f023f",
+     "size": 5903704
+    },
+    "music": {
+     "path": "stories/mountain_inn_music.ogg",
+     "sha256": "06be51fcf4223ffaff3ef4d0052087a195e8f1cc7bf25f33868028188db07b5c",
+     "size": 9976041
+    },
+    "ambience": {
+     "path": "stories/mountain_inn_ambience.ogg",
+     "sha256": "cc51c196d966c6169b21f9941de8a8426789011107ee21a3db8f2f8621b3ea18",
+     "size": 1391190
+    },
+    "meta": {
+     "path": "stories/mountain_inn.json",
+     "sha256": "a01950c2f9c80b02bfd3ec6846a031b91b80ee115946bd11436dd90f073bebdc",
+     "size": 267
     }
    }
   },
