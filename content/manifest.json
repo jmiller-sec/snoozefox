@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "stories": [
   {
    "id": "fox_truth",
@@ -138,6 +138,41 @@
      "path": "stories/cloud_forest.json",
      "sha256": "1431e12efe0cc2a9e53e0d120c6132f7a6ed0abd6c7f2ab23be6ad5237c5ce89",
      "size": 265
+    }
+   }
+  },
+  {
+   "id": "night_bookshop",
+   "title": "The Night Bookshop",
+   "subtitle": "Rain on glass \u00b7 old clock \u00b7 midnight bells",
+   "color": "0xFFFFB37A",
+   "length": "9 min",
+   "after": "rain",
+   "files": {
+    "voice": {
+     "path": "stories/night_bookshop_voice.ogg",
+     "sha256": "7674d68612658dc2d03ce185d96b702f9da490dda0af03f576ab509ce456567c",
+     "size": 3849953
+    },
+    "fx": {
+     "path": "stories/night_bookshop_fx.ogg",
+     "sha256": "cd868a46849b08ed69af5b96f0808c74f20a750db8bb6b03bbf1d4fde96fc12e",
+     "size": 5346055
+    },
+    "music": {
+     "path": "stories/night_bookshop_music.ogg",
+     "sha256": "2677803f2f2137d4bf1918d9620be3691f061ac9552229f6abd9700d5d5cddaa",
+     "size": 10037437
+    },
+    "ambience": {
+     "path": "stories/night_bookshop_ambience.ogg",
+     "sha256": "d590f21e284f759932da1fb3836146abeeaea30200a498e3bd96db07c2b24028",
+     "size": 1300316
+    },
+    "meta": {
+     "path": "stories/night_bookshop.json",
+     "sha256": "517e09c4e199a8d9a0eb6b2f39911802142c0aea0ee3cdce55f3a1c082fd8813",
+     "size": 273
     }
    }
   },
