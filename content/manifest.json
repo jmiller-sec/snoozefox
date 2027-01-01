@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "stories": [
   {
    "id": "fox_truth",
@@ -46,28 +46,63 @@
    "files": {
     "voice": {
      "path": "stories/pigs_hood_voice.ogg",
-     "sha256": "2070f7245107912667f49f18c3b7f90bdcc27f0dcfa7b42e8107a97848c25d2c",
-     "size": 4814111
+     "sha256": "42d3d9b77c4c470f2893c891398ffbb34575a5c045a45a7db954502a84e068e0",
+     "size": 4817103
     },
     "fx": {
      "path": "stories/pigs_hood_fx.ogg",
-     "sha256": "4ecf9a742960319c183ffb7156e8bbfcfa2fd30aeb107185aa3d4cd3b1f97b9a",
-     "size": 9136303
+     "sha256": "bb7304ac0decf5fc16122ee49625a695145a4e4305f942d300425c6a65c3d37d",
+     "size": 9136920
     },
     "music": {
      "path": "stories/pigs_hood_music.ogg",
-     "sha256": "1441bf8db458dad6e72ffaba57c149ec3e291bbb0d042b8e7a135b7d5534a338",
-     "size": 12490800
+     "sha256": "e7c45beeb951ff75bb51a8d3924df04dac28d8f4a1e19bc477f3b5fbc470729f",
+     "size": 12492228
     },
     "ambience": {
      "path": "stories/pigs_hood_ambience.ogg",
-     "sha256": "afb000f68aa87146bb87e5da76e70fb75abfcc2b975cf479c3b56c5852b81474",
-     "size": 1319924
+     "sha256": "c837afa3c29ce7aeac3eb83f014b4430fffe0052281b7a211e15b4907c3a0132",
+     "size": 1319717
     },
     "meta": {
      "path": "stories/pigs_hood.json",
-     "sha256": "812a27a3f03c07e08762e30e680ae7223669a7867462dc6768c94f5155bd4d65",
+     "sha256": "af93b7729b37f4c9e5f911b2ed78eefc162fe9cf171a21a9201face0c4fda7c3",
      "size": 258
+    }
+   }
+  },
+  {
+   "id": "pigs_hood_clean",
+   "title": "The Three Little Pigs (Hood Remix, Clean)",
+   "subtitle": "No cussing \u00b7 wind \u00b7 rain on brick",
+   "color": "0xFFFF8A3D",
+   "length": "12 min",
+   "after": "rain",
+   "files": {
+    "voice": {
+     "path": "stories/pigs_hood_clean_voice.ogg",
+     "sha256": "e1d18ac99ed2a0a83671ff4bc48c054cfbfdbc02c0049b493bb3aedecb453182",
+     "size": 4827156
+    },
+    "fx": {
+     "path": "stories/pigs_hood_clean_fx.ogg",
+     "sha256": "44799f14cccf00bbf83f07b4cb2d5fab800eea651f528a00cb30fa3c4969f34e",
+     "size": 9144923
+    },
+    "music": {
+     "path": "stories/pigs_hood_clean_music.ogg",
+     "sha256": "9a56965e0d68165941c5c00b08e21f86fb4d650e3d419078db7432de8a38687e",
+     "size": 12499975
+    },
+    "ambience": {
+     "path": "stories/pigs_hood_clean_ambience.ogg",
+     "sha256": "4897a8693718c43229fd6378af48c3f4cfb5ef5e09a3837863486b037e7d7984",
+     "size": 1319917
+    },
+    "meta": {
+     "path": "stories/pigs_hood_clean.json",
+     "sha256": "dc56b4c60d6d5ba3b7e599086b5227e53ca422f5c2a59a981d86930317b5ea18",
+     "size": 276
     }
    }
   },
