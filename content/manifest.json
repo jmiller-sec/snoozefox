@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "stories": [
   {
    "id": "fox_truth",
@@ -173,6 +173,41 @@
      "path": "stories/night_bookshop.json",
      "sha256": "517e09c4e199a8d9a0eb6b2f39911802142c0aea0ee3cdce55f3a1c082fd8813",
      "size": 273
+    }
+   }
+  },
+  {
+   "id": "night_ferry",
+   "title": "The Night Ferry",
+   "subtitle": "Engine hum \u00b7 lake water \u00b7 stars",
+   "color": "0xFF9FD8FF",
+   "length": "9 min",
+   "after": "ferry",
+   "files": {
+    "voice": {
+     "path": "stories/night_ferry_voice.ogg",
+     "sha256": "80777bbc29a7a6a00e52dbd55074a28ebcc050226c718bf882436e727f318bce",
+     "size": 3589006
+    },
+    "fx": {
+     "path": "stories/night_ferry_fx.ogg",
+     "sha256": "4085e9f99bc3f81b2b431f1c0749b7e52efa4526327af2737a71efba2d883223",
+     "size": 4581924
+    },
+    "music": {
+     "path": "stories/night_ferry_music.ogg",
+     "sha256": "d95421809926671952dd9235fa3b2d02c95e5b7958692365579ff359dca4b789",
+     "size": 9441261
+    },
+    "ambience": {
+     "path": "stories/night_ferry_ambience.ogg",
+     "sha256": "f5d5eafb0a059bc8b761f7b16784474f434390e6dd11e5502b0e57c595680611",
+     "size": 1290292
+    },
+    "meta": {
+     "path": "stories/night_ferry.json",
+     "sha256": "c975ab293d6d60e3eadf35835ba5a4b783a758371e91e393a7cb68765778e3bf",
+     "size": 264
     }
    }
   },
