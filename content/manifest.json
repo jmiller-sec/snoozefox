@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "stories": [
   {
    "id": "fox_truth",
@@ -33,6 +33,41 @@
      "path": "stories/fox_truth.json",
      "sha256": "e9be7a9efdc05a2f6918df80efc27ec4cc371ab0adbf1a9684b0e2bc4c02c6dc",
      "size": 257
+    }
+   }
+  },
+  {
+   "id": "pigs_hood",
+   "title": "The Three Little Pigs (Hood Remix)",
+   "subtitle": "Grown-folks version \u00b7 wind \u00b7 rain on brick",
+   "color": "0xFFFF8A3D",
+   "length": "12 min",
+   "after": "rain",
+   "files": {
+    "voice": {
+     "path": "stories/pigs_hood_voice.ogg",
+     "sha256": "2070f7245107912667f49f18c3b7f90bdcc27f0dcfa7b42e8107a97848c25d2c",
+     "size": 4814111
+    },
+    "fx": {
+     "path": "stories/pigs_hood_fx.ogg",
+     "sha256": "4ecf9a742960319c183ffb7156e8bbfcfa2fd30aeb107185aa3d4cd3b1f97b9a",
+     "size": 9136303
+    },
+    "music": {
+     "path": "stories/pigs_hood_music.ogg",
+     "sha256": "1441bf8db458dad6e72ffaba57c149ec3e291bbb0d042b8e7a135b7d5534a338",
+     "size": 12490800
+    },
+    "ambience": {
+     "path": "stories/pigs_hood_ambience.ogg",
+     "sha256": "afb000f68aa87146bb87e5da76e70fb75abfcc2b975cf479c3b56c5852b81474",
+     "size": 1319924
+    },
+    "meta": {
+     "path": "stories/pigs_hood.json",
+     "sha256": "812a27a3f03c07e08762e30e680ae7223669a7867462dc6768c94f5155bd4d65",
+     "size": 258
     }
    }
   },
