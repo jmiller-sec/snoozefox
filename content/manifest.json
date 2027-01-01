@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "stories": [
   {
    "id": "fox_truth",
@@ -103,6 +103,41 @@
      "path": "stories/pigs_hood_clean.json",
      "sha256": "dc56b4c60d6d5ba3b7e599086b5227e53ca422f5c2a59a981d86930317b5ea18",
      "size": 276
+    }
+   }
+  },
+  {
+   "id": "cloud_forest",
+   "title": "The Cloud Forest",
+   "subtitle": "Mountain river \u00b7 night frogs \u00b7 canopy rain",
+   "color": "0xFF8FE3B0",
+   "length": "10 min",
+   "after": "rain",
+   "files": {
+    "voice": {
+     "path": "stories/cloud_forest_voice.ogg",
+     "sha256": "f16e706ada735147f8ab0d41a8b8e963db07cd7803efd01330a303a5a54700fc",
+     "size": 3993500
+    },
+    "fx": {
+     "path": "stories/cloud_forest_fx.ogg",
+     "sha256": "a5a424a3487fa46ebdbe6038634b7b6b29720ec8ff823756f1be2864b0729f61",
+     "size": 6157487
+    },
+    "music": {
+     "path": "stories/cloud_forest_music.ogg",
+     "sha256": "cbae1bc83e5daf1b70dce6b4d8265d09c872680b042d2f552fd5b8cadd08d0bb",
+     "size": 10643699
+    },
+    "ambience": {
+     "path": "stories/cloud_forest_ambience.ogg",
+     "sha256": "f43e9e9739c9f0cce20d8a358bdb0de8615107d42708054876e15f5a102fa6ae",
+     "size": 1309366
+    },
+    "meta": {
+     "path": "stories/cloud_forest.json",
+     "sha256": "1431e12efe0cc2a9e53e0d120c6132f7a6ed0abd6c7f2ab23be6ad5237c5ce89",
+     "size": 265
     }
    }
   },
